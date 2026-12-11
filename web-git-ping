@@ -1,0 +1,7 @@
+---
+- name: Test AAP Connectivity with Ping
+  hosts: all
+  gather_facts: false
+  tasks:
+    - name: Ping target hosts
+      ansible.builtin.ping:
